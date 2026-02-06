@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Nhiệm vụ 2</title>
+
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: brown; /* màu nâu */
+        background-color: white; /* màu trắng để nổi chữ nâu */
+    }
+
+    form {
+        width: 500px;
+        margin: 30px auto;
+        background-color: white;
+        border: 2px solid brown;
+        border-radius: 8px;
+        padding: 20px;
+    }
+
+    h2, h3, label {
+        color:brown;
+    }
+
+    input, textarea {
+        border: 1px solid brown;
+        border-radius: 4px;
+        padding: 6px;
+        color: brown;
+    }
+
+    textarea {
+        width: 100%;
+    }
+
+    input[type="submit"] {
+        background-color: whitesmoke;
+        color: beige;
+        border:brown;
+        padding: 10px 20px;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    input[type="submit"]:hover {
+        background-color: whitesmoke;
+    }
+</style>
+
+</head>
+<body>
+
+<form action="#" method="POST">
+    <h2>Đóng góp ý kiến cho thư viện của nhà trường</h2>
+
+    <h3>1. Thông tin về người góp ý</h3>
+    <label>Họ và tên:
+        <input type="text" name="txtName">
+    </label>
+    <br><br>
+
+    <label>Địa chỉ Email:
+        <input type="email" name="txtEmail">
+    </label>
+
+    <h3>2. Đóng góp ý kiến</h3>
+    <label>Ý kiến đóng góp:</label><br>
+    <textarea name="txtComments" rows="6" cols="40"></textarea>
+
+    <br><br>
+    <label>Thể loại cần bổ sung thêm sách</label><br>
+    <input type="checkbox" name="chkTruyenNgan">Truyện ngắn<br>
+    <input type="checkbox" name="chkKiNang">Kĩ năng sống<br>
+    <input type="checkbox" name="chkCNTT">Công nghệ thông tin<br>
+    <input type="checkbox" name="chkTruyenTranh">Truyện tranh<br>
+    <input type="checkbox" name="chkLichSu">Lịch sử<br>
+
+    <br><br>
+    <input type="submit" name="cmd" value="Góp ý">
+</form>
+
+</body>
+</html>
